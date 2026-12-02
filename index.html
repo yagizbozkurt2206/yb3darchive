@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YB | Automotive Archive</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <a href="#" class="logo">YB<span>®</span></a>
+
+    <nav id="primaryNav">
+        <a href="#collection">KOLEKSİYON</a>
+        <a href="#about">HAKKIMDA</a>
+        <a href="#contact">İLETİŞİM</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menüyü aç" aria-controls="primaryNav" aria-expanded="false">
+        <span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+
+    <span class="header-info">3D VISUALS / 2026</span>
+</header>
+
+<section class="hero">
+    <video class="hero-video" autoplay muted loop playsinline webkit-playsinline preload="auto" fetchpriority="high" aria-hidden="true">
+        <source src="images/3%20Ocak%206.mp4?v=2" type="video/mp4">
+    </video>
+    <span class="eyebrow">PERSONAL 3D ARCHIVE</span>
+
+    <h1>
+        BUILT IN<br>
+        <span>ANOTHER</span> WORLD.
+    </h1>
+
+    <div class="hero-bottom">
+        <p>
+            Otomobillerden çok daha fazlası;<br>
+            gerçekçi, sinematik 3D sahneler.
+        </p>
+
+        <a href="#collection">KOLEKSİYONU KEŞFET ↘</a>
+    </div>
+</section>
+
+<div class="collection-area" id="collectionArea">
+    <div class="collection-switcher" id="collection" role="tablist" aria-label="Koleksiyon türü">
+        <button class="collection-tab is-active" id="carsTab" type="button" role="tab" aria-selected="true" aria-controls="cars">ARAÇLAR</button>
+        <button class="collection-tab" id="cinematicsTab" type="button" role="tab" aria-selected="false" aria-controls="cinematics">SİNEMATİKLER</button>
+    </div>
+</div>
+
+<section class="gallery" id="cars" role="tabpanel" aria-labelledby="carsTab">
+
+    <div class="section-title">
+        <div>
+            <span>SELECTED WORKS / 001—007</span>
+            <h2>THE GARAGE<sup>®</sup></h2>
+        </div>
+
+        <p>BLENDER RENDERS<br>PERSONAL COLLECTION</p>
+    </div>
+
+    <div class="carousel-nav">
+        <span class="carousel-counter"><span id="carouselCurrent">01</span><span class="carousel-divider">/</span><span id="carouselTotal">06</span></span>
+        <div class="carousel-arrows">
+            <button type="button" id="previousCar" aria-label="Önceki araç">←</button>
+            <button type="button" id="nextCar" aria-label="Sonraki araç">→</button>
+        </div>
+    </div>
+
+    <div class="car-grid" id="carCarousel" role="region" aria-label="Araç koleksiyonu" tabindex="0">
+
+    <article class="car-card">
+    <div class="crt-container" data-title="Lamborghini Huracan" data-video-forward="images/lambo%20ileri.mp4" role="button" tabindex="0" aria-label="Lamborghini Huracan videosunu aç">
+        <img src="images/car-01.webp" alt="Lamborghini Huracan" loading="lazy">
+        <div class="crt-rgb"></div>
+        <div class="crt-scanlines"></div>
+        <div class="crt-glass"></div>
+        <div class="crt-vignette"></div>
+        <span class="screen-label">YB ARCHIVE / 001</span>
+    </div>
+    <div class="car-info">
+        <span>01 / SPORT</span>
+    </div>
+    <h3>Lamborghini Huracan</h3>
+</article>
+
+        <article class="car-card">
+            <div class="crt-container" data-title="Alfa Romeo Giulia Quadrifoglio" data-video-forward="images/alfaromeo%20ileri.mp4" role="button" tabindex="0" aria-label="Alfa Romeo Giulia Quadrifoglio videosunu aç">
+                <img src="images/car-02.webp" alt="Alfa Romeo Giulia Quadrifoglio" loading="lazy">
+                <div class="crt-rgb"></div>
+                <div class="crt-scanlines"></div>
+                <div class="crt-glass"></div>
+                <div class="crt-vignette"></div>
+                <span class="screen-label">YB ARCHIVE / 002</span>
+            </div>
+            <div class="car-info">
+                <span>02 / SPORT</span>
+            </div>
+            <h3>Alfa Romeo Giulia Quadrifoglio</h3>
+        </article>
+
+        <article class="car-card">
+            <div class="crt-container" data-title="BMW M5" data-video-forward="images/bmw%20m5%20ileri.mp4" role="button" tabindex="0" aria-label="BMW M5 videosunu aç">
+                <img src="images/bmw%20m5.webp" alt="BMW M5" loading="lazy">
+                <div class="crt-rgb"></div>
+                <div class="crt-scanlines"></div>
+                <div class="crt-glass"></div>
+                <div class="crt-vignette"></div>
+                <span class="screen-label">YB ARCHIVE / 003</span>
+            </div>
+            <div class="car-info">
+                <span>03 / SPORT</span>
+            </div>
+            <h3>BMW M5</h3>
+        </article>
+
+        <article class="car-card">
+            <div class="crt-container" data-title="Ferrari 812 GTS" data-video-forward="images/ferrari%20ileri.mp4" role="button" tabindex="0" aria-label="Ferrari 812 GTS videosunu aç">
+                <img src="images/car-04.jpg" alt="Ferrari 812 GTS" loading="lazy">
+                <div class="crt-rgb"></div>
+                <div class="crt-scanlines"></div>
+                <div class="crt-glass"></div>
+                <div class="crt-vignette"></div>
+                <span class="screen-label">YB ARCHIVE / 004</span>
+            </div>
+            <div class="car-info">
+                <span>04 / SPORT</span>
+            </div>
+            <h3>Ferrari 812 GTS</h3>
+        </article>
+
+        <article class="car-card">
+            <div class="crt-container" data-title="Audi RS Q8" data-video-forward="images/audi%20q8%20ileri.mp4" role="button" tabindex="0" aria-label="Audi RS Q8 videosunu aç">
+                <img src="images/audi%20q8.webp" alt="Audi RS Q8" loading="lazy">
+                <div class="crt-rgb"></div>
+                <div class="crt-scanlines"></div>
+                <div class="crt-glass"></div>
+                <div class="crt-vignette"></div>
+                <span class="screen-label">YB ARCHIVE / 005</span>
+            </div>
+            <div class="car-info">
+                <span>05 / SPORT</span>
+            </div>
+            <h3>Audi RS Q8</h3>
+        </article>
+
+        <article class="car-card">
+            <div class="crt-container" data-title="Toyota GT86" data-video-forward="images/toyota%20ileri.mp4?v=2" role="button" tabindex="0" aria-label="Toyota GT86 videosunu aç">
+                <img src="images/car-03.webp" alt="Toyota GT86" loading="lazy">
+                <div class="crt-rgb"></div>
+                <div class="crt-scanlines"></div>
+                <div class="crt-glass"></div>
+                <div class="crt-vignette"></div>
+                <span class="screen-label">YB ARCHIVE / 006</span>
+            </div>
+            <div class="car-info">
+                <span>06 / SPORT</span>
+            </div>
+            <h3>Toyota GT86</h3>
+        </article>
+
+        <article class="car-card">
+            <div class="crt-container" data-title="BMW 1 E82" data-video-forward="images/bmw%201%20e82%20ileri.mp4" role="button" tabindex="0" aria-label="BMW 1 E82 videosunu aç">
+                <img src="images/bmw%201%20e82.webp" alt="BMW 1 E82" loading="lazy">
+                <div class="crt-rgb"></div>
+                <div class="crt-scanlines"></div>
+                <div class="crt-glass"></div>
+                <div class="crt-vignette"></div>
+                <span class="screen-label">YB ARCHIVE / 007</span>
+            </div>
+            <div class="car-info">
+                <span>07 / SPORT</span>
+            </div>
+            <h3>BMW 1 E82</h3>
+        </article>
+
+    </div>
+</section>
+
+<section class="gallery cinematic-gallery" id="cinematics" role="tabpanel" aria-labelledby="cinematicsTab" hidden>
+    <div class="section-title">
+        <div>
+            <span>SELECTED WORKS / 008—010</span>
+            <h2>CINEMATIC WORLDS</h2>
+        </div>
+
+        <p>BLENDER CINEMATICS<br>VISUAL STORIES</p>
+    </div>
+
+    <div class="carousel-nav">
+        <span class="carousel-counter"><span id="cinematicCurrent">01</span><span class="carousel-divider">/</span><span id="cinematicTotal">03</span></span>
+        <div class="carousel-arrows">
+            <button type="button" id="previousCinematic" aria-label="Önceki sinematik">←</button>
+            <button type="button" id="nextCinematic" aria-label="Sonraki sinematik">→</button>
+        </div>
+    </div>
+
+    <div class="car-grid" id="cinematicCarousel" role="region" aria-label="Sinematik videolar" tabindex="0">
+        <article class="car-card">
+            <div class="crt-container" data-kind="cinematic" data-title="WW1" data-video-forward="images/ww1%20sinematik-1.mp4" role="button" tabindex="0" aria-label="WW1 sinematiğini oynat">
+                <video class="cinematic-preview" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+                    <source src="images/ww1%20sinematik-1.mp4" type="video/mp4">
+                </video>
+                <div class="crt-rgb"></div>
+                <div class="crt-scanlines"></div>
+                <div class="crt-glass"></div>
+                <div class="crt-vignette"></div>
+                <span class="screen-label">YB VISUALS / 008</span>
+            </div>
+            <div class="car-info">
+                <span>08 / CINEMATIC</span>
+            </div>
+            <h3>WW1</h3>
+        </article>
+
+        <article class="car-card">
+            <div class="crt-container" data-kind="cinematic" data-title="BLADE RUNNER" data-video-forward="images/blade%20runner%20sinematik-2.mp4" role="button" tabindex="0" aria-label="Blade Runner sinematiğini oynat">
+                <video class="cinematic-preview" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+                    <source src="images/blade%20runner%20sinematik-2.mp4" type="video/mp4">
+                </video>
+                <div class="crt-rgb"></div>
+                <div class="crt-scanlines"></div>
+                <div class="crt-glass"></div>
+                <div class="crt-vignette"></div>
+                <span class="screen-label">YB VISUALS / 009</span>
+            </div>
+            <div class="car-info">
+                <span>09 / CINEMATIC</span>
+            </div>
+            <h3>BLADE RUNNER</h3>
+        </article>
+
+        <article class="car-card">
+            <div class="crt-container" data-kind="cinematic" data-title="GTA 6" data-video-forward="images/gta%206%20sinematik%20-3.mp4" role="button" tabindex="0" aria-label="GTA 6 sinematik-3 videoyu oynat">
+                <video class="cinematic-preview" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+                    <source src="images/gta%206%20sinematik%20-3.mp4" type="video/mp4">
+                </video>
+                <div class="crt-rgb"></div>
+                <div class="crt-scanlines"></div>
+                <div class="crt-glass"></div>
+                <div class="crt-vignette"></div>
+                <span class="screen-label">YB VISUALS / 010</span>
+            </div>
+            <div class="car-info">
+                <span>10 / CINEMATIC</span>
+            </div>
+            <h3>GTA 6</h3>
+        </article>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <span>ABOUT THE ARCHIVE</span>
+
+    <div class="about-content">
+        <h2>DESIGN.<br>FORM.<br><i>MOTION.</i></h2>
+
+        <p>
+            Bu arşiv, otomobil tasarımına duyduğum ilgiyi,
+            Blender ile ürettiğim 3D modelleri ve görsel
+            denemeleri bir araya getiriyor.
+        </p>
+    </div>
+</section>
+
+<footer id="contact">
+    <a href="#" class="logo">YB®</a>
+    <span>DESIGNED WITH BLENDER</span>
+    <span>© 2026</span>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+    <div class="lightbox-chrome lightbox-topbar">
+        <a href="#" class="lightbox-brand">YB<span>® / VISUAL ARCHIVE</span></a>
+        <div class="lightbox-vehicle">
+            <span id="lightboxMode">INTERACTIVE VIEW / 360°</span>
+            <h2 id="lightboxTitle">ARAÇ GÖRÜNÜMÜ</h2>
+        </div>
+        <button id="closeLightbox" aria-label="Videoyu kapat"><span aria-hidden="true">×</span><span class="close-label">KAPAT</span></button>
+    </div>
+    <video id="lightboxVideo" class="is-active" muted playsinline webkit-playsinline loop preload="none" aria-label="Seçilen videoyu oynat" aria-hidden="false">
+        <source type="video/mp4">
+        Tarayıcınız video oynatmayı desteklemiyor.
+    </video>
+    <div class="video-loader" id="videoLoader" role="status" aria-label="Video yükleniyor" aria-hidden="true">
+        <span aria-hidden="true"></span>
+    </div>
+    <div class="lightbox-chrome lightbox-controls">
+        <div class="rotation-help">
+            <span class="rotation-icon" aria-hidden="true">↔</span>
+            <span><strong>360° GÖRÜNÜM</strong><small>Çevirmek için tıklayıp sürükle</small></span>
+        </div>
+        <label class="rotation-slider" for="rotationSlider">
+            <span class="rotation-slider-label">GÖRÜNÜM AÇISI <span>360°</span></span>
+            <input id="rotationSlider" type="range" min="0" max="1000" step="1" value="0" aria-label="Aracı sağa veya sola döndür">
+        </label>
+        <div class="lightbox-hint"><span class="drag-key">TIKLA VE SÜRÜKLE</span><span>SAĞA / SOLA DÖNDÜR</span></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
